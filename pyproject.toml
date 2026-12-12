@@ -1,6 +1,6 @@
 [project]
 name = "btx-skill-jev-judge"
-version = "0.3.10"
+version = "0.3.11"
 description = "Batch-judge items with the TypeSafe Jev API: run, summarize and check-key from the command line"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -12,7 +12,10 @@ dependencies = [
     "lib_log_rich>=8.2.2",
     "lib_layered_config>=8.1.0",
     "pydantic>=2.14.3",
-    "orjson>=3.13.0",
+    # The JSON parser (pydantic_core.from_json: Rust, with free-threaded wheels), imported
+    # directly. No version here: pydantic pins its pydantic-core exactly, and a floor raised by the
+    # dependency update to a newer pydantic-core than that pin would make the project unresolvable.
+    "pydantic-core",
     "httpx2>=2.14.0",
 ]
 license = { text = "MIT" }
