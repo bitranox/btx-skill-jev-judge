@@ -10,7 +10,7 @@ dependencies = [
     "click>=8.5.1",
     "lib_cli_exit_tools>=2.5.0",
     "lib_log_rich>=8.3.1",
-    "lib_layered_config>=9.1.0",
+    "lib_layered_config>=9.1.1",
     "pydantic>=2.14.4",
     # The JSON parser (pydantic_core.from_json: Rust, with free-threaded wheels), imported
     # directly. No version here: pydantic pins its pydantic-core exactly, and a floor raised by the
