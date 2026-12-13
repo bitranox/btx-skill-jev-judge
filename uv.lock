@@ -16,6 +16,7 @@ exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for 
 exclude-newer-span = "P7D"
 
 [options.exclude-newer-package]
+btx-skill-jev-judge = false
 lib-cli-exit-tools = false
 lib-layered-config = false
 lib-log-rich = false
@@ -127,7 +128,7 @@ dev = [
 requires-dist = [
     { name = "bandit", marker = "extra == 'dev'", specifier = ">=1.9.4" },
     { name = "build", marker = "extra == 'dev'", specifier = ">=1.6.1" },
-    { name = "certifi", marker = "extra == 'dev'", specifier = ">=2026.10.23" },
+    { name = "certifi", marker = "extra == 'dev'", specifier = ">=2026.11.20" },
     { name = "click", specifier = ">=8.5.1" },
     { name = "click", marker = "extra == 'dev'", specifier = ">=8.5.1" },
     { name = "httpx2", specifier = ">=2.14.0" },
@@ -136,10 +137,10 @@ requires-dist = [
     { name = "import-linter", marker = "extra == 'dev'", specifier = ">=2.15" },
     { name = "jaraco-context", marker = "extra == 'dev'", specifier = ">=6.1.2" },
     { name = "lib-cli-exit-tools", specifier = ">=2.5.0" },
-    { name = "lib-layered-config", specifier = ">=8.1.0" },
-    { name = "lib-log-rich", specifier = ">=8.2.2" },
+    { name = "lib-layered-config", specifier = ">=9.1.0" },
+    { name = "lib-log-rich", specifier = ">=8.3.1" },
     { name = "pip-audit", marker = "extra == 'dev'", specifier = ">=2.10.1" },
-    { name = "pydantic", specifier = ">=2.14.3" },
+    { name = "pydantic", specifier = ">=2.14.4" },
     { name = "pydantic-core" },
     { name = "pynacl", marker = "extra == 'dev'", specifier = ">=1.6.2" },
     { name = "pyright", extras = ["nodejs"], marker = "extra == 'dev'", specifier = ">=1.1.414" },
@@ -149,11 +150,11 @@ requires-dist = [
     { name = "python-multipart", marker = "extra == 'dev'", specifier = ">=0.0.32" },
     { name = "rich-click", specifier = ">=1.9.9" },
     { name = "rtoml", marker = "extra == 'dev'", specifier = ">=0.14.0" },
-    { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.17.4" },
+    { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.17.6" },
     { name = "textual", marker = "extra == 'dev'", specifier = ">=8.2.8" },
     { name = "twine", marker = "extra == 'dev'", specifier = ">=7.0.0" },
     { name = "urllib3", marker = "extra == 'dev'", specifier = ">=2.8.0" },
-    { name = "virtualenv", marker = "extra == 'dev'", specifier = ">=21.15.6" },
+    { name = "virtualenv", marker = "extra == 'dev'", specifier = ">=21.16.0" },
     { name = "wheel", marker = "extra == 'dev'", specifier = ">=0.48.0" },
 ]
 provides-extras = ["dev"]

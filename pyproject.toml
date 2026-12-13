@@ -9,9 +9,9 @@ dependencies = [
     # Imported directly (adapters/cli/main.py, commands/config.py), not only through rich-click.
     "click>=8.5.1",
     "lib_cli_exit_tools>=2.5.0",
-    "lib_log_rich>=8.2.2",
-    "lib_layered_config>=8.1.0",
-    "pydantic>=2.14.3",
+    "lib_log_rich>=8.3.1",
+    "lib_layered_config>=9.1.0",
+    "pydantic>=2.14.4",
     # The JSON parser (pydantic_core.from_json: Rust, with free-threaded wheels), imported
     # directly. No version here: pydantic pins its pydantic-core exactly, and a floor raised by the
     # dependency update to a newer pydantic-core than that pin would make the project unresolvable.
@@ -56,7 +56,7 @@ dev = [
   "pytest-cov>=7.1.0",
   "pytest-xdist>=3.8.0",
   "hypothesis>=6.168.5",
-  "ruff>=0.17.4",
+  "ruff>=0.17.6",
   "pyright[nodejs]>=1.1.414",
   "bandit>=1.9.4",
   "build>=1.6.1",
@@ -80,8 +80,8 @@ dev = [
   "wheel>=0.48.0",               # CVE-2025-24049
   "pynacl>=1.6.2",               # CVE-2025-69277
   "urllib3>=2.8.0",              # CVE-2025-66471, CVE-2025-66418
-  "virtualenv>=21.15.6",        # CVE-2025-22702
-  "certifi>=2026.10.23",         # GHSA-6q48-6c7w-9gw2
+  "virtualenv>=21.16.0",        # CVE-2025-22702
+  "certifi>=2026.11.20",         # GHSA-6q48-6c7w-9gw2
 ]
 
 [project.scripts]
@@ -285,4 +285,4 @@ ignores = ["E003"]
 
 [tool.uv]
 exclude-newer = "7 days"
-exclude-newer-package = {lib-cli-exit-tools = false, lib-layered-config = false, lib-log-rich = false}
+exclude-newer-package = {lib-cli-exit-tools = false, lib-layered-config = false, lib-log-rich = false, btx-skill-jev-judge = false}
