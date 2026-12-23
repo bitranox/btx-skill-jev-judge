@@ -26,6 +26,7 @@ from .context import (
     restore_traceback_state,
     snapshot_traceback_state,
 )
+from .exit_codes import code_for_an_unhandled_exception
 
 if TYPE_CHECKING:
     from collections.abc import Callable, Sequence
@@ -74,7 +75,7 @@ def _run_cli(argv: Sequence[str] | None, *, services_factory: Callable[[], AppSe
         apply_traceback_preferences(tracebacks_enabled)
         length_limit = TRACEBACK_VERBOSE_LIMIT if tracebacks_enabled else TRACEBACK_SUMMARY_LIMIT
         lib_cli_exit_tools.print_exception_message(trace_back=tracebacks_enabled, length_limit=length_limit)
-        return lib_cli_exit_tools.get_system_exit_code(exc)
+        return code_for_an_unhandled_exception(exc)
 
 
 def main(

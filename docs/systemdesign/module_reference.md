@@ -137,12 +137,12 @@ Run `lint-imports` to verify compliance.
 
 ## Exit Codes
 
-| Code | Meaning                                                                                                   |
-|------|-----------------------------------------------------------------------------------------------------------|
-| 0    | Yes: every item answered (`run`), no flat question (`summarize`), a key is present (`check-key`)          |
-| 1    | No: a row failed (`run`), a question looks flat (`summarize`), or no key was found (`check-key`)          |
-| 2    | Usage, input or IO error, also an out-of-range flag; stderr `jev-judge: <reason>`; click usage errors too |
-| 78   | Broken configuration; stderr `Error: <reason>`                                                            |
+| Code | Meaning                                                                                                                         |
+|------|---------------------------------------------------------------------------------------------------------------------------------|
+| 0    | Yes: every item answered (`run`), no flat question (`summarize`), a key is present (`check-key`)                                |
+| 1    | No: a row failed (`run`), a question looks flat (`summarize`), or no key was found (`check-key`)                                |
+| 2    | Usage, input or IO error, also an out-of-range flag; stderr `jev-judge: <reason>`; click usage errors and unexpected errors too |
+| 78   | Broken configuration; stderr `Error: <reason>`                                                                                  |
 
 Under `--json-bare` an input or configuration error still prints `{"error": "<reason>"}` on stdout;
 a click usage error (bad option type, unknown option, `--json` with `--json-bare`) prints no JSON.

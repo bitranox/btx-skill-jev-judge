@@ -5,6 +5,11 @@ the [Keep a Changelog](https://keepachangelog.com/) format.
 
 ## [Unreleased]
 
+### Fixed
+
+- An unexpected error (a defect in the program) ends with exit code 2, "could not run", instead of 1. 1 means
+  "no" here, so a script reading only the exit code took a crash for a result.
+
 ## [0.3.12] - 2026-12-13
 
 ### Fixed

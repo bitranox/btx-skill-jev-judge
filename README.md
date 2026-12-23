@@ -188,7 +188,7 @@ jev-judge summarize --rows rows.jsonl
 |-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 0         | Yes: every item answered (`run`), no flat question (`summarize`), a key is present (`check-key`)                                                                                 |
 | 1         | No: some row failed (`run`), a question looks flat (`summarize`), or no key was found (`check-key`)                                                                              |
-| 2         | Usage, input or IO error (also an out-of-range flag); stderr says `jev-judge: <reason>`                                                                                          |
+| 2         | Usage, input or IO error (also an out-of-range flag); stderr says `jev-judge: <reason>`. Also an unexpected error                                                                |
 | 78        | Broken configuration, such as `judge.attempts` above 10 (`run`, `config`) or a refused `LOG_*` variable (`config`, `run`, `summarize`, `logdemo`); stderr says `Error: <reason>` |
 
 A click usage error (a bad option type, an unknown option, `--json` together with `--json-bare`)
