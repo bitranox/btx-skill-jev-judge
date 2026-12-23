@@ -5,6 +5,10 @@ the [Keep a Changelog](https://keepachangelog.com/) format.
 
 ## [Unreleased]
 
+### Changed
+
+- Runtime floor raised: `lib_layered_config>=9.2.1`.
+
 ### Fixed
 
 - An unexpected error (a defect in the program) ends with exit code 2, "could not run", instead of 1. 1 means
